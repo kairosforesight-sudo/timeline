@@ -1,0 +1,14 @@
+{
+  "id": "convergence-20260115-eu-ai-act-health-procurement-gap",
+  "entry_ids": [
+    "health-20260802-eu-ai-act-health-ai-compliance",
+    "health-20251001-vendor-legacy-product-eol"
+  ],
+  "time_window_start": "2026-01-01",
+  "time_window_end": "2026-12-31",
+  "mechanism": "The EU AI Act's August 2, 2026 compliance deadline for high-risk health AI systems coincides with the announced end-of-life date for a widely deployed legacy diagnostic AI product. Health systems that have not completed migration to compliant alternatives by Q2 2026 face a choice between operating a non-compliant system or experiencing a gap in AI-assisted diagnostic capability. The convergence creates a compressed procurement and integration window for replacement products that are themselves required to demonstrate Act compliance prior to deployment — a condition that currently few products in the market have satisfied.",
+  "contributor": "contributor-github-username",
+  "status": "proposed",
+  "date_submitted": "2026-01-15",
+  "pr_url": "https://github.com/kairos-project/kairos/pull/142"
+}

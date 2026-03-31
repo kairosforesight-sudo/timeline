@@ -1,0 +1,28 @@
+{
+  "id": "regulation-20240513-eu-ai-act-high-risk-compliance",
+  "title": "EU AI Act: High-Risk AI System Compliance Deadline",
+  "institution": "European Union",
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+  "source_type": "regulatory_text",
+  "sphere": "regulation",
+  "sector": "artificial_intelligence",
+  "date_announced": "2024-05-13",
+  "date_target": "2026-08-02",
+  "confidence_level": "confirmed",
+  "status": "active",
+  "summary": "The EU AI Act, published in the Official Journal of the European Union on July 12, 2024, requires all high-risk AI systems — including those used in employment, education, critical infrastructure, and law enforcement — to comply with the Act's requirements by August 2, 2026. High-risk system operators must implement risk management systems, maintain technical documentation, ensure human oversight, and register in the EU database for high-risk AI systems.",
+  "implications": "This deadline creates a hard procurement and deployment constraint for enterprise AI vendors selling into EU markets, and establishes the first binding compliance framework for AI systems used in clinical decision support and diagnostic tools in the health sector. Non-EU vendors seeking EU market access must also comply, making this a de facto global compliance event for large AI deployments.",
+  "tags": [
+    "eu_ai_act",
+    "high_risk_ai",
+    "compliance_deadline",
+    "artificial_intelligence",
+    "regulation",
+    "european_union",
+    "enterprise_ai"
+  ],
+  "child_entry_ids": [
+    "health-20260802-eu-ai-act-health-ai-compliance"
+  ],
+  "revision_history": []
+}

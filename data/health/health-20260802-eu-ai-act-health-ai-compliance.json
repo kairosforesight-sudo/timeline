@@ -1,0 +1,26 @@
+{
+  "id": "health-20260802-eu-ai-act-health-ai-compliance",
+  "title": "EU AI Act: Health AI High-Risk Compliance Deadline",
+  "institution": "European Union",
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+  "source_type": "regulatory_text",
+  "sphere": "health",
+  "sector": "health_ai",
+  "date_announced": "2024-05-13",
+  "date_target": "2026-08-02",
+  "confidence_level": "confirmed",
+  "status": "active",
+  "summary": "AI systems used in clinical decision support, diagnostic imaging, and patient triage are classified as high-risk under Annex III of the EU AI Act. As of August 2, 2026, all such systems deployed within the EU must comply with Article 9 risk management requirements, Article 10 data governance standards, Article 13 transparency obligations, and Article 14 human oversight provisions. Hospitals, health systems, and AI vendors supplying clinical AI tools to EU markets are all subject to this deadline.",
+  "implications": "Hospitals and health systems procuring AI-assisted diagnostic tools must audit existing deployments against Act requirements before August 2026, or face enforcement risk. This may accelerate or delay enterprise AI procurement cycles across EU health systems depending on vendor readiness.",
+  "tags": [
+    "eu_ai_act",
+    "health_ai",
+    "clinical_decision_support",
+    "diagnostic_ai",
+    "compliance_deadline",
+    "european_union",
+    "regulation"
+  ],
+  "parent_entry_id": "regulation-20240513-eu-ai-act-high-risk-compliance",
+  "revision_history": []
+}
